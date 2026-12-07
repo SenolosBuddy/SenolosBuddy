@@ -46,6 +46,3 @@
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="38" height="38" /></a>
   <a href="https://www.sublimetext.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="38" height="38" /></a>
 </p>
-
-// Requirement 1: Arrow function 1 & Requirement 2: Template literal 1
-const f1 = (a) => `Value 1: ${a}`;

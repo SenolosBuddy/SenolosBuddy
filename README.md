@@ -46,6 +46,8 @@
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="38" height="38" /></a>
   <a href="https://www.sublimetext.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="38" height="38" /></a>
 </p>
+// Requirement 2: Destructured object 1
+const { title: t1, author: a1 } = book1;
+// Requirement 2: Destructured object 2
+const { title: t2, author: a2 } = book2;
 
-// Requirement 1: Object literal 1
-const book1 = { title: "JS Basics", author: "Goy" };

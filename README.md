@@ -49,7 +49,5 @@
 
 // Requirement 3: Const variable 1
 const x = 10;
-// Requirement 3: Const variable 2
-const y = 20;
 
 

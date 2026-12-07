@@ -49,5 +49,3 @@
 
 // Requirement 1: Array 1
 const colors1 = ["red", "green"];
-// Requirement 1: Array 2
-const colors2 = ["blue", "yellow"];

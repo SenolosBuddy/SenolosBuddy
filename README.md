@@ -49,5 +49,3 @@
 
 // Requirement 1: Object literal 1
 const book1 = { title: "JS Basics", author: "Goy" };
-// Requirement 1: Object literal 2
-const book2 = { title: "React Guide", author: "Jane" };

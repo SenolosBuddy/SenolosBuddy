@@ -51,7 +51,5 @@
 const f1 = (a) => `Value 1: ${a}`;
 // Requirement 1: Arrow function 2 & Requirement 2: Template literal 2
 const f2 = (b) => `Value 2: ${b}`;
-// Requirement 1: Arrow function 3 & Requirement 2: Template literal 3
-const f3 = (c) => `Value 3: ${c}`;
 
 

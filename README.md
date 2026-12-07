@@ -48,6 +48,3 @@
 </p>
 // Requirement 3: Template literal 1
 console.log(`Book 1: "${t1}" by ${a1}`);
-// Requirement 3: Template literal 2
-console.log(`Book 2: "${t2}" by ${a2}`);
-

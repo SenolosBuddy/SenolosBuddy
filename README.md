@@ -49,6 +49,4 @@
 
 // Requirement 2: Destructured array 1
 const [c1, c2] = colors1;
-// Requirement 2: Destructured array 2
-const [c3, c4] = colors2;
 

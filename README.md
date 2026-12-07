@@ -46,4 +46,10 @@
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="38" height="38" /></a>
   <a href="https://www.sublimetext.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="38" height="38" /></a>
 </p>
+// Requirement 3: Let variable 1 & Requirement 3: Array (list)
+let list = [3, 12, 5, 18, 7];
+// Requirement 3: Let variable 2
+let evenSum = 0;
+// Requirement 3: Let variable 3
+let oddSum = 0;
 

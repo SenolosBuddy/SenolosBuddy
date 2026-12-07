@@ -48,6 +48,4 @@
 </p>
 // Requirement 2: Destructured object 1
 const { title: t1, author: a1 } = book1;
-// Requirement 2: Destructured object 2
-const { title: t2, author: a2 } = book2;
 

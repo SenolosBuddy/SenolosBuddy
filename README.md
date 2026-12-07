@@ -46,14 +46,18 @@
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="38" height="38" /></a>
   <a href="https://www.sublimetext.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sublimetext-colored.svg" alt="Sublime Text" title="Sublime Text" width="38" height="38" /></a>
 </p>
-let k = 0;
-// Requirement 1: Loop 2
-while (k < list.length) {
-  // Requirement 2: Conditional 2
-  if (list[k] % 2 !== 0) {
-    oddSum += list[k];
+// Requirement 1: Class 1
+class Account {
+  constructor(balance) {
+    this.balance = balance;
   }
-  k++;
+  // Requirement 3: Method 1
+  withdraw(amount) {
+    // Requirement 4: Conditional 1
+    if (this.balance >= amount) {
+      this.balance -= amount;
+      return true;
+    }
+    return false;
+  }
 }
-
-console.log(evenSum, oddSum);

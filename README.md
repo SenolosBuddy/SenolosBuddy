@@ -50,6 +50,4 @@
 let list = [3, 12, 5, 18, 7];
 // Requirement 3: Let variable 2
 let evenSum = 0;
-// Requirement 3: Let variable 3
-let oddSum = 0;
 

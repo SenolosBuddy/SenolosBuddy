@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/SenolosBuddy">
-    <img src="https://img.shields.io/github/followers/buddy-jr?logo=github&style=for-the-badge&color=0891b2&labelColor=0d1117" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/SenolosBuddy?logo=github&style=for-the-badge&color=0891b2&labelColor=0d1117" alt="GitHub Followers" />
   </a>
   <a href="mailto:Buddsenoloslll@gmail.com">
     <img src="https://img.shields.io/badge/Email-Buddsenoloslll%40gmail.com-0891b2?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" />
